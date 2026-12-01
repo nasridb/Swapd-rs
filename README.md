@@ -1,5 +1,5 @@
 # swapd-rs
-# swapd (v0.4.1)
+# swapd
 
 Daemon Rust untuk Android (root) yang mengatur memori secara dinamis:
 
